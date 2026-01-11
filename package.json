@@ -1,0 +1,38 @@
+{
+  "name": "farrer-co-website-clone",
+  "version": "1.0.0",
+  "description": "A complete, responsive clone of the Farrer & Co law firm website with modern design and full functionality",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "python -m http.server 8000",
+    "test": "echo \"No tests specified\" && exit 0",
+    "build": "echo \"Static site - no build process required\"",
+    "deploy": "echo \"Deploy to your preferred hosting service\""
+  },
+  "keywords": [
+    "law-firm",
+    "website",
+    "responsive",
+    "modern-design",
+    "legal-services",
+    "html5",
+    "css3",
+    "javascript",
+    "professional",
+    "lawyer-website"
+  ],
+  "author": "Web Developer",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+} 
